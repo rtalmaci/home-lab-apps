@@ -4,7 +4,7 @@ name: bazarr
 description: bazarr helm chart for Kubernetes
 type: application
 # image: ghcr.io/lavx/bazarr
-version: 2.7.3
+version: 2.7.4
 # image: ghcr.io/lavx/bazarr
 appVersion: "2.8.1"
 maintainers: []
