@@ -6,7 +6,7 @@ type: application
 # image: ghcr.io/lavx/bazarr
 version: 2.7.4
 # image: ghcr.io/lavx/bazarr
-appVersion: "2.8.1"
+appVersion: "2.8.2"
 maintainers: []
 sources:
   - https://github.com/morpheus65535/bazarr
