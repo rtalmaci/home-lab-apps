@@ -168,6 +168,21 @@ entries:
     version: 1.0.0
   prowlarr:
   - apiVersion: v2
+    appVersion: 3.2.1
+    created: "2026-12-23T11:04:36.351396085Z"
+    description: prowlarr helm chart for Kubernetes
+    digest: 460a04b9fcd9e0b564a419e890e3e8d95b46464c471d6fb8dd9e1273e7db6608
+    home: https://github.com/prowlarr/prowlarr
+    kubeVersion: '>=1.23.0-0'
+    name: prowlarr
+    sources:
+    - https://github.com/prowlarr/prowlarr
+    - https://docs.linuxserver.io/images/docker-prowlarr/
+    type: application
+    urls:
+    - https://github.com/rtalmaci/home-lab-apps/releases/download/prowlarr-2.5.7/prowlarr-2.5.7.tgz
+    version: 2.5.7
+  - apiVersion: v2
     appVersion: 3.1.0
     created: "2026-11-24T23:03:33.413404638Z"
     description: prowlarr helm chart for Kubernetes
@@ -665,4 +680,4 @@ entries:
     urls:
     - https://github.com/rtalmaci/home-lab-apps/releases/download/sonarr-1.0.0/sonarr-1.0.0.tgz
     version: 1.0.0
-generated: "2026-12-17T23:02:54.103499287Z"
+generated: "2026-12-23T11:04:36.351455375Z"
