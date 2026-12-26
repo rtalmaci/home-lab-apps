@@ -440,6 +440,21 @@ entries:
     version: 1.0.0
   radarr:
   - apiVersion: v2
+    appVersion: 7.1.2
+    created: "2026-12-26T11:06:36.930279102Z"
+    description: radarr helm chart for Kubernetes
+    digest: 89c65f17f41f6b537cec87cf548399d791125cb68d041c61d3c265b86b818766
+    home: https://github.com/Radarr/Radarr
+    kubeVersion: '>=1.23.0-0'
+    name: radarr
+    sources:
+    - https://docs.linuxserver.io/images/docker-radarr/
+    - https://github.com/Radarr/Radarr
+    type: application
+    urls:
+    - https://github.com/rtalmaci/home-lab-apps/releases/download/radarr-6.3.4/radarr-6.3.4.tgz
+    version: 6.3.4
+  - apiVersion: v2
     appVersion: 7.0.3
     created: "2026-11-18T15:59:26.481454457Z"
     description: radarr helm chart for Kubernetes
@@ -680,4 +695,4 @@ entries:
     urls:
     - https://github.com/rtalmaci/home-lab-apps/releases/download/sonarr-1.0.0/sonarr-1.0.0.tgz
     version: 1.0.0
-generated: "2026-12-23T11:04:36.351455375Z"
+generated: "2026-12-26T11:06:36.930325522Z"
