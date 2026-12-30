@@ -6,7 +6,7 @@ type: application
 # image: lscr.io/linuxserver/qbittorrent
 version: 5.2.5
 # image: lscr.io/linuxserver/qbittorrent
-appVersion: "5.3.1"
+appVersion: "5.3.2"
 maintainers: []
 sources:
   - https://docs.linuxserver.io/images/docker-qbittorrent/
